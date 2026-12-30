@@ -2,7 +2,7 @@
 
 ملفات كود شرح الفصل التاسع من كتاب Introduction to Programming Using Python (Daniel Liang) على قناة Baraa || Web Dev.
 
-- الفيديو: العرض الأول (Premiere) يوم 2026-12-31 الساعة 01:22 بتوقيت Asia/Hebron
+- الفيديو: https://www.youtube.com/watch?v=fd-f67hhJk4
 - قائمة تشغيل السلسلة: https://www.youtube.com/playlist?list=PLB2zsi9w9QOg
 - السلايدات (PDF): https://drive.google.com/file/d/1-9Z1E7XhyS5PR2qCdJwsP0fO85KTw3Rg/view?usp=drivesdk
 - التمارين مع الحلول (PDF): https://drive.google.com/file/d/1XbX240PBbVsXfZaiMofUbP4oXjBXUnEP/view?usp=drivesdk

@@ -2,7 +2,7 @@
 
 ملفات كود شرح الفصل الثامن من كتاب Introduction to Programming Using Python (Daniel Liang) على قناة Baraa || Web Dev.
 
-- الفيديو: العرض الأول (Premiere) يوم 2026-12-31 الساعة 01:22 بتوقيت Asia/Hebron
+- الفيديو: https://www.youtube.com/watch?v=ePKUXk-Hbyg
 - قائمة تشغيل السلسلة: https://www.youtube.com/playlist?list=PLB2zsi9w9QOg
 - السلايدات (PDF): https://drive.google.com/file/d/1TdZIfJwaHN0U6oEoPoe_eWgtQJKgS5s8/view?usp=drivesdk
 - التمارين مع الحلول (PDF): https://drive.google.com/file/d/1kO7u4NcNQAx8kUl0W3UKAu8Tsy2kMdy5/view?usp=drivesdk
