@@ -1,13 +1,29 @@
-# Chapter 17 - Sorting | الفرز
+# Chapter 17 — Sorting | الفرز وخوارزمياته
 
-Code from the Chapter 17 lecture of *Introduction to Programming Using Python* by Daniel Liang.
+ملفات كود شرح الفصل السابع عشر من كتاب Introduction to Programming Using Python (Daniel Liang) على قناة Baraa || Web Dev.
 
-- `BubbleSort.py` - bubble sort with early stop (17.2)
-- `MergeSort.py` - merge sort (17.3)
-- `QuickSort.py` - quick sort, simple and in-place (17.4)
-- `HeapSort.py` - heap sort (17.5)
-- `BucketRadixSort.py` - bucket, counting and radix sort (17.6)
-- `ExternalSort.py` - external sort simulation (17.7)
-- `SortRace.py` - mini project: compare the algorithms
+- الفيديو: العرض الأول (Premiere) يوم 2027-01-08 الساعة 01:22 بتوقيت Asia/Hebron
+- قائمة تشغيل السلسلة: https://www.youtube.com/playlist?list=PLB2zsi9w9QOg
+- السلايدات (PDF): https://drive.google.com/file/d/1pKigYsSHuwIseiYf95vaJ0OCHxQ8Nfph/view?usp=drivesdk
+- التمارين مع الحلول (PDF): https://drive.google.com/file/d/1Kkv9HjlEXy6t_Yh9hx0K31OkB-tRhoKT/view?usp=drivesdk
+- ملخص الفصل صفحة واحدة (PDF): https://drive.google.com/file/d/17U8djhByptoq3UY6A9faTZFSY2w74UBY/view?usp=drivesdk
 
-Run any file with `python3 <file>.py`.
+## أقسام الفصل
+- 17.1 Introduction
+- 17.2 Bubble Sort
+- 17.3 Merge Sort
+- 17.4 Quick Sort
+- 17.5 Heap Sort
+- 17.6 Bucket Sort and Radix Sort
+- 17.7 External Sort
+
+## الملفات
+- `BubbleSort.py` فرز الفقاعة مع التوقف المبكر (17.2)
+- `MergeSort.py` فرز الدمج (17.3)
+- `QuickSort.py` الفرز السريع: البسيط وبنفس المكان (17.4)
+- `HeapSort.py` فرز الكومة (17.5)
+- `BucketRadixSort.py` فرز السلة والعدّ والأساس (17.6)
+- `ExternalSort.py` محاكاة الفرز الخارجي (17.7)
+- `SortRace.py` مشروع صغير: سباق مقارنة خوارزميات الفرز
+
+شغّل أي ملف بـ `python3 اسم_الملف.py` وجرّب تغيير القيم بنفسك.
