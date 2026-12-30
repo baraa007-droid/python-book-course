@@ -1,0 +1,20 @@
+# 10.2 - creating, indexing, slicing, operators, comprehensions, methods
+import random
+lst = [2, 3, 4, 1, 32]
+print(len(lst), max(lst), min(lst), sum(lst))
+print(lst[0], lst[-1], lst[1:3], lst[:2], lst[3:])
+print(lst + [9], 2 * [1, 2], 4 in lst)
+print([x * x for x in range(5) if x % 2 == 0])
+lst.append(19)
+lst.insert(1, 25)
+print(lst, lst.count(4), lst.index(4))
+print(lst.pop(), lst.pop(0))
+lst.sort()
+print(lst)
+lst.reverse()
+print(lst)
+print("Jane John Peter Susan".split())
+print("09/20/2012".split("/"))
+random.seed(7)
+random.shuffle(lst)
+print(lst)
