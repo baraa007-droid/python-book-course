@@ -2,7 +2,7 @@
 
 ملفات كود شرح الفصل العاشر من كتاب Introduction to Programming Using Python (Daniel Liang) على قناة Baraa || Web Dev.
 
-- الفيديو: العرض الأول (Premiere) يوم 2027-01-01 الساعة 01:22 بتوقيت Asia/Hebron
+- الفيديو: https://www.youtube.com/watch?v=vWrmKT5oD1s
 - قائمة تشغيل السلسلة: https://www.youtube.com/playlist?list=PLB2zsi9w9QOg
 - السلايدات (PDF): https://drive.google.com/file/d/1V5o9idyxQpFe8n1_goobAcdOAs7T5uh5/view?usp=drivesdk
 - التمارين مع الحلول (PDF): https://drive.google.com/file/d/163E0vHk_2u4f4XmciH7LuiXVuxC_bTgY/view?usp=drivesdk
