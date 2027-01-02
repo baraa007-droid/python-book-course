@@ -2,7 +2,7 @@
 
 ملفات كود شرح الفصل الحادي عشر من كتاب Introduction to Programming Using Python (Daniel Liang) على قناة Baraa || Web Dev.
 
-- الفيديو: العرض الأول (Premiere) يوم 2027-01-02 الساعة 01:22 بتوقيت Asia/Hebron
+- الفيديو: https://www.youtube.com/watch?v=PkN9_2FM3Fo
 - قائمة تشغيل السلسلة: https://www.youtube.com/playlist?list=PLB2zsi9w9QOg
 - السلايدات (PDF): https://drive.google.com/file/d/1HN3UuLft-tcB4QeLpMC8EJYEeCWdEDMc/view?usp=drivesdk
 - التمارين مع الحلول (PDF): https://drive.google.com/file/d/1zNOHI1eQk6DjFlAS5VJ6r5em5D9zgmrU/view?usp=drivesdk
